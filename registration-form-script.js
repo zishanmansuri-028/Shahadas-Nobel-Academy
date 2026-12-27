@@ -301,6 +301,7 @@ document.getElementById('resetBtn').onclick = () => {
         form.reset();
         ageInput.value = '';
     }
+};
 
 // Show sliding alert on page load
 window.addEventListener('load', () => {
@@ -315,5 +316,3 @@ window.addEventListener('load', () => {
         alertBar.classList.remove('show');
     }, 6000);
 });
-
-};
